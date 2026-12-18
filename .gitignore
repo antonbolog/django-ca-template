@@ -47,6 +47,7 @@ instance/
 # dotenv
 .env
 .env.*
+!.env.example
 
 # Docker
 *.pid
